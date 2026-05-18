@@ -1,0 +1,32 @@
+# Index mapping for Copilot support
+# This file lists agents and skills and points to the source files under .claude
+agents:
+  - name: code-reviewer
+    source: ".claude/agents/code-reviewer.md"
+  - name: devops-engineer
+    source: ".claude/agents/devops-enginner.md"
+  - name: docker-expert
+    source: ".claude/agents/docker-expert.md"
+  - name: kubernetes-specialist
+    source: ".claude/agents/kubernetes-specialist.md"
+  - name: security-engineer
+    source: ".claude/agents/security-engineer.md"
+  - name: spring-boot-engineer
+    source: ".claude/agents/spring-boot-engineer.md"
+
+skills:
+  - name: ast-grep
+    source: ".claude/skills/ast-grep/SKILL.md"
+  - name: design-patterns
+    source: ".claude/skills/design-patterns/SKILL.md"
+  - name: code-quality
+    source: ".claude/skills/code-quality/SKILL.md"
+  - name: jpa-patterns
+    source: ".claude/skills/jpa-patterns/SKILL.md"
+  - name: logging-patterns
+    source: ".claude/skills/logging-patterns/SKILL.md"
+  - name: spring-boot
+    source: ".claude/skills/spring-boot/SKILL.md"
+
+# Use the sync script to populate .github/copilot with copies/adaptations of these files
+
